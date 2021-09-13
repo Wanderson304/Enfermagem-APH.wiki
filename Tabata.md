@@ -11,6 +11,6 @@ Senha: RDFE@74185263LL <br>
 
 0 - [Auxiliar de Enfermagem](https://etip.com.br/) <br>
 1 - [Técnico em Enfermagem](https://etip.com.br/) <br>
-2 - [Graduação em Enfermagem em UTI]() <br>
+2 - [Graduação em Enfermagem em UTI](https://www.uninove.br/) <br>
 
 
